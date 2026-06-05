@@ -1,0 +1,49 @@
+.demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 36px 24px;
+  border: 1px solid #2e2e2e;
+  border-radius: 12px;
+  background: #1a1a1a;
+}
+
+.demoText {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.demoButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.btnGreen,
+.btnOrange {
+  padding: 8px 24px;
+  font-size: 14px;
+  font-family: inherit;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.btnGreen:hover,
+.btnOrange:hover {
+  opacity: 0.75;
+}
+
+.btnGreen {
+  background: #1a2e1a;
+  color: #4CAF50;
+}
+
+.btnOrange {
+  background: #2e1e0a;
+  color: #FF9800;
+}
